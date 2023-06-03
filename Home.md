@@ -1,4 +1,5 @@
-Welcome to the MultiPlug.Ext.FileImporter wiki!
+## MultiPlug.Ext.FileImporter
+The MultiPlug.Ext.FileImporter Extension allows the import of Comma or Tab Separated files into MultiPlug. Each Row will trigger a MultiPlug Event.
 ## Setup: Create a new File Type
 ![image](https://github.com/Industry4/MultiPlug.Ext.FileImporter/assets/14904422/461fa47f-bbbd-4f9b-ab8b-0e69922faeca)
 
